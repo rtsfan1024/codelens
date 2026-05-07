@@ -6,7 +6,7 @@
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.7+-3178C6?logo=typescript&logoColor=white)](https://www.typescriptlang.org)
 [![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](https://opensource.org/licenses/Apache-2.0)
 
-CodeLens 是一个独立的代码审查工具，基于自研 [simple-agent](../simple-agent) SDK 构建，参考 [opencode](https://github.com/opencode-ai/opencode) 的核心 System Prompt 设计理念，针对 code review 场景进行了深度优化。在目标项目的 git 仓库目录下运行，即可自动分析代码变更并输出结构化的审查报告。
+CodeLens 是一个独立的代码审查工具，基于自研 [simple-agent](../simple-agent) SDK 构建，参考 [opencode](https://github.com/anomalyco/opencode) 的核心 System Prompt 设计理念，针对 code review 场景进行了深度优化。在目标项目的 git 仓库目录下运行，即可自动分析代码变更并输出结构化的审查报告。
 
 ## 特性
 
