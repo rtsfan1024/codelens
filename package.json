@@ -1,0 +1,37 @@
+{
+  "name": "codelens",
+  "version": "0.1.0",
+  "description": "LLM-powered code review agent — prompt-driven architecture, dual-platform PR support, built on simple-agent SDK",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "bin": {
+    "codereview": "./dist/cli.js"
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "build": "tsc",
+    "clean": "rm -rf dist",
+    "cli": "npx tsx src/cli.ts",
+    "example": "npx tsx examples/basic-review.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": ["agent", "code-review", "llm", "openai"],
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "license": "Apache-2.0",
+  "dependencies": {
+    "simple-agent": "file:../simple-agent"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.0",
+    "tsx": "^4.19.0",
+    "@types/node": "^22.0.0"
+  }
+}
